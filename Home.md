@@ -1,3 +1,4 @@
-# Week numbers
+## [Week number](https://github.com/KeesHiemstra/DiscoverDate/wiki/Week-number)
 
-Background information: https://en.wikipedia.org/wiki/ISO_week_date
+_**ISO 8601**_
+
